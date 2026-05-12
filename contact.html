@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact | My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">MyPortfolio</div>
+    <button class="hamburger" id="menuBtn" aria-label="Open menu">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="contact.html" class="active">Contact</a>
+      <button class="dark-toggle" id="darkToggle">Dark mode</button>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <h1>Get in <span class="accent">Touch</span></h1>
+    <p>Have a question?</p>
+  </section>
+
+  <section class="contact-section">
+    <div class="contact-grid">
+
+      <div class="contact-info">
+        <h2>Let's talk!</h2>
+        <p>I am available for any questions.
+        <div class="contact-items">
+          <div class="contact-item">📧 christopherlopez@royal.edu.mx</div>
+          <div class="contact-item">🌐 github.com/Chris-Edu-mx</div>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="name">Name *</label>
+          <input type="text" id="name" placeholder="Your name" />
+          <span class="error-msg" id="nameError">Please enter your name.</span>
+        </div>
+        <div class="form-group">
+          <label for="email">Email address *</label>
+          <input type="email" id="email" placeholder="youremail@example.com" />
+          <span class="error-msg" id="emailError">Please enter a valid email address.</span>
+        </div>
+        <div class="form-group">
+          <label for="message">Message *</label>
+          <textarea id="message" rows="5" placeholder="Write your message here..."></textarea>
+          <span class="error-msg" id="messageError">Please write your message.</span>
+        </div>
+        <button type="submit" class="btn-primary full-width">Send message</button>
+        <div class="success-msg" id="successMsg">Message sent successfully</div>
+      </form>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Christopher</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

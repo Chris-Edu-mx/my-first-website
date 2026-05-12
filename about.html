@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Me | My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">MyPortfolio</div>
+    <button class="hamburger" id="menuBtn" aria-label="Open menu">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About Me</a>
+      <a href="contact.html">Contact</a>
+      <button class="dark-toggle" id="darkToggle"> Dark mode</button>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <h1>About <span class="accent">Me</span></h1>
+    <p>A little about me</p>
+  </section>
+
+  <section class="about-content">
+    <div class="about-grid">
+      <div class="about-image">
+        <div class="avatar-placeholder large"> -> </div>
+      </div>
+      <div class="about-text">
+        <h2>Hi! I'm Christopher</h2>
+        <p>I'm a web development student creating web sites. I'm still learning to build websites using HTML, CSS, and JavaScript.</p>
+        <p> </p>
+
+        <div class="info-cards">
+          <div class="info-card">
+            <span class="info-icon">📍</span>
+            <div>
+              <strong>Location</strong>
+              <p>Mexico</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-icon">🎓</span>
+            <div>
+              <strong>Education</strong>
+              <p>Web Development</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-icon">💼</span>
+            <div>
+              <strong>Interest</strong>
+              <p>Frontend Development</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-icon">🌱</span>
+            <div>
+              <strong>Currently learning</strong>
+              <p>JavaScript & CCS</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="contact.html" class="btn-primary">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Christopher</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio | Christopher</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">MyPortfolio</div>
+    <button class="hamburger" id="menuBtn" aria-label="Open menu">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="contact.html">Contact</a>
+      <button class="dark-toggle" id="darkToggle">Dark mode</button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="hero-tag">Hi, I'm</p>
+      <h1 class="hero-name">Christopher</h1>
+      <p class="hero-subtitle">Web Developer Beginner · Student</p>
+      <div class="hero-buttons">
+        <a href="about.html" class="btn-primary">About Me</a>
+        <a href="contact.html" class="btn-secondary">Contact</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="avatar-placeholder">Hi</div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects-grid">
+
+      <div class="card">
+        <div class="card-icon">🌐</div>
+        <h3>Personal Website</h3>
+        <p>My first website built from scratch using HTML, CSS, and JavaScript.</p>
+        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🎨</div>
+        <h3>UI/UX Design</h3>
+        <p>A prototype created in Figma</p>
+        <span class="tag">Figma</span><span class="tag">UX</span>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">📱</div>
+        <h3>Responsive Page</h3>
+        <p>This Page adapted for both mobile and desktop devices.</p>
+        <span class="tag">Flexbox</span><span class="tag">Grid</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-list">
+      <div class="skill-item"><span>HTML5</span><div class="bar"><div style="width:30%"></div></div></div>
+      <div class="skill-item"><span>CSS3</span><div class="bar"><div style="width:32%"></div></div></div>
+      <div class="skill-item"><span>JavaScript</span><div class="bar"><div style="width:31%"></div></div></div>
+      <div class="skill-item"><span>UX Design</span><div class="bar"><div style="width:30%"></div></div></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Christopher </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
